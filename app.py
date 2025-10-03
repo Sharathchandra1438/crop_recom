@@ -13,7 +13,7 @@ st.set_page_config(
 @st.cache_resource
 def load_model():
     try:
-        with open('crop_recommendation_model.pkl', 'rb') as file:
+        with open('crop_model.pkl', 'rb') as file:
             model = pickle.load(file)
         return model
     except FileNotFoundError:
